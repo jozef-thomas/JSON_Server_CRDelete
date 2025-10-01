@@ -13,7 +13,7 @@ const ViewEmployee = () => {
         })
         .catch(err=>console.log(err))
     },[])
-
+//comment
     const deleteValue=(id)=>{
         console.log(id)
         axios.delete("http://localhost:3001/employees/"+id)
